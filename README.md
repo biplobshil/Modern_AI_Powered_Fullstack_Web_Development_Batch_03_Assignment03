@@ -2,7 +2,7 @@
 
 খুলনার বটিয়াঘাটার সুগন্ধি **ভাটেল চাল**-এর অনলাইন ব্যবসার মালিকের জন্য অ্যাডমিন ড্যাশবোর্ড। মালিক পেজটা খুলে ৫ সেকেন্ডের মধ্যেই দেখতে পাবেন আজ কত বিক্রি হলো, কতগুলো অর্ডার এখনো পাঠানো বাকি আর কোন প্যাকেটের স্টক শেষ হয়ে আসছে।
 
-**🔗 লাইভ সাইট:** https://biplobshil.github.io/REPO_NAME/
+**🔗 লাইভ সাইট:** https://biplobshil.github.io/Modern_AI_Powered_Fullstack_Web_Development_Batch_03_Assignment03/
 
 > Modern AI Powered Fullstack Web Development (Batch 03) — Assignment 03: AI দিয়ে একটি সুন্দর অ্যাডমিন ড্যাশবোর্ড
 > আগের মিশন: [ভাটেল চালের ল্যান্ডিং পেজ](https://biplobshil.github.io/Modern_AI_Powered_Fullstack_Web_Development_Batch_03_Assignment02/)
